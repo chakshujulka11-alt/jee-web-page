@@ -7102,12 +7102,12 @@
     ["Sex determination","class 11","biology"]
   );
 
-  q('GEN-BIO-PRINCIPLESOFINHERITA-0055', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Mendel\'s laws', 'Easy', 'single_correct',
-    "Regarding Mendel\'s laws: Law of independent assortment: genes assort independently?",
+  q('GEN-BIO-PRINCIPLESOFINHERITA-0055', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Mendel's laws', 'Easy', 'single_correct',
+    "Regarding Mendel's laws: Law of independent assortment: genes assort independently?",
     ["Law of independent assortment: genes assort independently","This statement is incorrect.","The opposite is true.","This applies only in specific conditions."],
     ["D"],
     "Law of independent assortment: genes assort independently",
-    ["Mendel\'s laws","class 11","biology"]
+    ["Mendel's laws","class 11","biology"]
   );
 
   q('GEN-BIO-PRINCIPLESOFINHERITA-0056', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Linkage', 'Medium', 'single_correct',
@@ -7118,20 +7118,20 @@
     ["Linkage","class 11","biology"]
   );
 
-  q('GEN-BIO-PRINCIPLESOFINHERITA-0057', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Mendel\'s laws', 'Hard', 'single_correct',
-    "Regarding Mendel\'s laws: Linkage reduces recombination frequency?",
+  q('GEN-BIO-PRINCIPLESOFINHERITA-0057', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Mendel's laws', 'Hard', 'single_correct',
+    "Regarding Mendel's laws: Linkage reduces recombination frequency?",
     ["Linkage reduces recombination frequency","This statement is incorrect.","The opposite is true.","This applies only in specific conditions."],
     ["A"],
     "Linkage reduces recombination frequency",
-    ["Mendel\'s laws","class 11","biology"]
+    ["Mendel's laws","class 11","biology"]
   );
 
-  q('GEN-BIO-PRINCIPLESOFINHERITA-0058', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Mendel\'s laws', 'Medium', 'single_correct',
-    "Regarding Mendel\'s laws: Turner syndrome: 45,X; Klinefelter: 47,XXY?",
+  q('GEN-BIO-PRINCIPLESOFINHERITA-0058', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Mendel's laws', 'Medium', 'single_correct',
+    "Regarding Mendel's laws: Turner syndrome: 45,X; Klinefelter: 47,XXY?",
     ["Turner syndrome: 45,X; Klinefelter: 47,XXY","This statement is incorrect.","The opposite is true.","This applies only in specific conditions."],
     ["B"],
     "Turner syndrome: 45,X; Klinefelter: 47,XXY",
-    ["Mendel\'s laws","class 11","biology"]
+    ["Mendel's laws","class 11","biology"]
   );
 
   q('GEN-BIO-PRINCIPLESOFINHERITA-0059', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Linkage', 'Hard', 'single_correct',
@@ -7358,28 +7358,28 @@
     ["Mutation","class 11","biology"]
   );
 
-  q('GEN-BIO-PRINCIPLESOFINHERITA-0087', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Mendel\'s laws', 'Easy', 'single_correct',
-    "Regarding Mendel\'s laws: Linkage reduces recombination frequency?",
+  q('GEN-BIO-PRINCIPLESOFINHERITA-0087', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Mendel's laws', 'Easy', 'single_correct',
+    "Regarding Mendel's laws: Linkage reduces recombination frequency?",
     ["Linkage reduces recombination frequency","This statement is incorrect.","The opposite is true.","This applies only in specific conditions."],
     ["B"],
     "Linkage reduces recombination frequency",
-    ["Mendel\'s laws","class 11","biology"]
+    ["Mendel's laws","class 11","biology"]
   );
 
-  q('GEN-BIO-PRINCIPLESOFINHERITA-0088', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Mendel\'s laws', 'Hard', 'single_correct',
-    "Regarding Mendel\'s laws: Law of independent assortment: genes assort independently?",
+  q('GEN-BIO-PRINCIPLESOFINHERITA-0088', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Mendel's laws', 'Hard', 'single_correct',
+    "Regarding Mendel's laws: Law of independent assortment: genes assort independently?",
     ["Law of independent assortment: genes assort independently","This statement is incorrect.","The opposite is true.","This applies only in specific conditions."],
     ["B"],
     "Law of independent assortment: genes assort independently",
-    ["Mendel\'s laws","class 11","biology"]
+    ["Mendel's laws","class 11","biology"]
   );
 
-  q('GEN-BIO-PRINCIPLESOFINHERITA-0089', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Mendel\'s laws', 'Medium', 'single_correct',
-    "Regarding Mendel\'s laws: Law of segregation: alleles separate during gamete formation?",
+  q('GEN-BIO-PRINCIPLESOFINHERITA-0089', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Mendel's laws', 'Medium', 'single_correct',
+    "Regarding Mendel's laws: Law of segregation: alleles separate during gamete formation?",
     ["Law of segregation: alleles separate during gamete formation","This statement is incorrect.","The opposite is true.","This applies only in specific conditions."],
     ["D"],
     "Law of segregation: alleles separate during gamete formation",
-    ["Mendel\'s laws","class 11","biology"]
+    ["Mendel's laws","class 11","biology"]
   );
 
   q('GEN-BIO-PRINCIPLESOFINHERITA-0090', 'Biology', 'Class 11', 'principles of inheritance and variation', 'Genetic disorders', 'Medium', 'single_correct',
@@ -26670,5 +26670,3 @@
     ["Epithelial","class 11","biology"]
   );
 
-  });
-window.__JEE_CLASS11_ADDITIONAL_BIOLOGY__ = QS;

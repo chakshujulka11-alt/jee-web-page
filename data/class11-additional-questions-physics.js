@@ -10606,20 +10606,20 @@
     ["Resistivity","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0156', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff\'s laws', 'Medium', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0156', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff's laws', 'Medium', 'single_correct',
     [],
     ["59.08","60.19","104.91","52.50"],
     ["C"],
     "Using R = ρL/A: Apply the formula R = ρL/A with the given values.",
-    ["Kirchhoff\'s laws","class 11","physics"]
+    ["Kirchhoff's laws","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0157', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff\'s laws', 'Medium', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0157', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff's laws', 'Medium', 'single_correct',
     [],
     ["40.17","75.95","58.96","23.71"],
     ["A"],
     "Using Parallel: 1/R = 1/R₁ + 1/R₂ + ...: Apply the formula Parallel: 1/R = 1/R₁ + 1/R₂ + ... with the given values.",
-    ["Kirchhoff\'s laws","class 11","physics"]
+    ["Kirchhoff's laws","class 11","physics"]
   );
 
   q('GEN-PHY-CURRENTELECTRICITY-0158', 'Physics', 'Class 11', 'Current electricity', 'Resistivity', 'Easy', 'single_correct',
@@ -10630,28 +10630,28 @@
     ["Resistivity","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0159', 'Physics', 'Class 11', 'Current electricity', 'Ohm\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0159', 'Physics', 'Class 11', 'Current electricity', 'Ohm's law', 'Easy', 'single_correct',
     ["A current of {I} A flows through a resistor of {R} Ω. Find the potential difference.","A {V} V battery is connected across a resistor. If the current is {I} A, find the resistance."],
     ["11.90","13.61","15.35","12.17"],
     ["C"],
     "Using V = IR: Apply the formula V = IR with the given values.",
-    ["Ohm\'s law","class 11","physics"]
+    ["Ohm's law","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0160', 'Physics', 'Class 11', 'Current electricity', 'Ohm\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0160', 'Physics', 'Class 11', 'Current electricity', 'Ohm's law', 'Medium', 'single_correct',
     [],
     ["8.43","8.95","10.48","14.68"],
     ["B"],
     "Using Series: R = R₁ + R₂ + ...: Apply the formula Series: R = R₁ + R₂ + ... with the given values.",
-    ["Ohm\'s law","class 11","physics"]
+    ["Ohm's law","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0161', 'Physics', 'Class 11', 'Current electricity', 'Ohm\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0161', 'Physics', 'Class 11', 'Current electricity', 'Ohm's law', 'Hard', 'single_correct',
     [],
     ["73.68","143.40","104.16","114.15"],
     ["A"],
     "Using Series: R = R₁ + R₂ + ...: Apply the formula Series: R = R₁ + R₂ + ... with the given values.",
-    ["Ohm\'s law","class 11","physics"]
+    ["Ohm's law","class 11","physics"]
   );
 
   q('GEN-PHY-CURRENTELECTRICITY-0162', 'Physics', 'Class 11', 'Current electricity', 'Power', 'Hard', 'single_correct',
@@ -10662,12 +10662,12 @@
     ["Power","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0163', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff\'s laws', 'Easy', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0163', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff's laws', 'Easy', 'single_correct',
     ["A current of {I} A flows through a resistor of {R} Ω. Find the potential difference.","A {V} V battery is connected across a resistor. If the current is {I} A, find the resistance."],
     ["70.76","36.17","90.53","79.61"],
     ["D"],
     "Using V = IR: Apply the formula V = IR with the given values.",
-    ["Kirchhoff\'s laws","class 11","physics"]
+    ["Kirchhoff's laws","class 11","physics"]
   );
 
   q('GEN-PHY-CURRENTELECTRICITY-0164', 'Physics', 'Class 11', 'Current electricity', 'Power', 'Hard', 'single_correct',
@@ -10710,20 +10710,20 @@
     ["Series/Parallel resistors","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0169', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff\'s laws', 'Medium', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0169', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff's laws', 'Medium', 'single_correct',
     ["A current of {I} A flows through a resistor of {R} Ω. Find the potential difference.","A {V} V battery is connected across a resistor. If the current is {I} A, find the resistance."],
     ["2.95","2.87","5.21","4.44"],
     ["D"],
     "Using V = IR: Apply the formula V = IR with the given values.",
-    ["Kirchhoff\'s laws","class 11","physics"]
+    ["Kirchhoff's laws","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0170', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff\'s laws', 'Hard', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0170', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff's laws', 'Hard', 'single_correct',
     ["A current of {I} A flows through a resistor of {R} Ω. Find the potential difference.","A {V} V battery is connected across a resistor. If the current is {I} A, find the resistance."],
     ["63.10","102.44","45.53","86.63"],
     ["A"],
     "Using V = IR: Apply the formula V = IR with the given values.",
-    ["Kirchhoff\'s laws","class 11","physics"]
+    ["Kirchhoff's laws","class 11","physics"]
   );
 
   q('GEN-PHY-CURRENTELECTRICITY-0171', 'Physics', 'Class 11', 'Current electricity', 'Series/Parallel resistors', 'Medium', 'single_correct',
@@ -10734,12 +10734,12 @@
     ["Series/Parallel resistors","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0172', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff\'s laws', 'Medium', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0172', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff's laws', 'Medium', 'single_correct',
     ["A current of {I} A flows through a resistor of {R} Ω. Find the potential difference.","A {V} V battery is connected across a resistor. If the current is {I} A, find the resistance."],
     ["76.36","63.02","56.17","120.78"],
     ["A"],
     "Using V = IR: Apply the formula V = IR with the given values.",
-    ["Kirchhoff\'s laws","class 11","physics"]
+    ["Kirchhoff's laws","class 11","physics"]
   );
 
   q('GEN-PHY-CURRENTELECTRICITY-0173', 'Physics', 'Class 11', 'Current electricity', 'Series/Parallel resistors', 'Medium', 'single_correct',
@@ -10790,20 +10790,20 @@
     ["Series/Parallel resistors","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0179', 'Physics', 'Class 11', 'Current electricity', 'Ohm\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0179', 'Physics', 'Class 11', 'Current electricity', 'Ohm's law', 'Easy', 'single_correct',
     [],
     ["63.25","75.11","58.42","74.58"],
     ["D"],
     "Using Series: R = R₁ + R₂ + ...: Apply the formula Series: R = R₁ + R₂ + ... with the given values.",
-    ["Ohm\'s law","class 11","physics"]
+    ["Ohm's law","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0180', 'Physics', 'Class 11', 'Current electricity', 'Ohm\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0180', 'Physics', 'Class 11', 'Current electricity', 'Ohm's law', 'Medium', 'single_correct',
     [],
     ["39.33","25.62","57.01","38.15"],
     ["C"],
     "Using Parallel: 1/R = 1/R₁ + 1/R₂ + ...: Apply the formula Parallel: 1/R = 1/R₁ + 1/R₂ + ... with the given values.",
-    ["Ohm\'s law","class 11","physics"]
+    ["Ohm's law","class 11","physics"]
   );
 
   q('GEN-PHY-CURRENTELECTRICITY-0181', 'Physics', 'Class 11', 'Current electricity', 'Power', 'Easy', 'single_correct',
@@ -10846,12 +10846,12 @@
     ["Power","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0186', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff\'s laws', 'Hard', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0186', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff's laws', 'Hard', 'single_correct',
     [],
     ["72.63","91.20","105.42","138.99"],
     ["B"],
     "Using R = ρL/A: Apply the formula R = ρL/A with the given values.",
-    ["Kirchhoff\'s laws","class 11","physics"]
+    ["Kirchhoff's laws","class 11","physics"]
   );
 
   q('GEN-PHY-CURRENTELECTRICITY-0187', 'Physics', 'Class 11', 'Current electricity', 'Power', 'Easy', 'single_correct',
@@ -10862,20 +10862,20 @@
     ["Power","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0188', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff\'s laws', 'Medium', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0188', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff's laws', 'Medium', 'single_correct',
     [],
     ["26.89","33.32","24.55","16.43"],
     ["A"],
     "Using Parallel: 1/R = 1/R₁ + 1/R₂ + ...: Apply the formula Parallel: 1/R = 1/R₁ + 1/R₂ + ... with the given values.",
-    ["Kirchhoff\'s laws","class 11","physics"]
+    ["Kirchhoff's laws","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0189', 'Physics', 'Class 11', 'Current electricity', 'Ohm\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0189', 'Physics', 'Class 11', 'Current electricity', 'Ohm's law', 'Easy', 'single_correct',
     [],
     ["72.42","139.34","111.36","60.08"],
     ["A"],
     "Using R = ρL/A: Apply the formula R = ρL/A with the given values.",
-    ["Ohm\'s law","class 11","physics"]
+    ["Ohm's law","class 11","physics"]
   );
 
   q('GEN-PHY-CURRENTELECTRICITY-0190', 'Physics', 'Class 11', 'Current electricity', 'Resistivity', 'Medium', 'single_correct',
@@ -10894,12 +10894,12 @@
     ["Power","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0192', 'Physics', 'Class 11', 'Current electricity', 'Ohm\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0192', 'Physics', 'Class 11', 'Current electricity', 'Ohm's law', 'Medium', 'single_correct',
     [],
     ["14.74","7.80","21.95","9.73"],
     ["C"],
     "Using Parallel: 1/R = 1/R₁ + 1/R₂ + ...: Apply the formula Parallel: 1/R = 1/R₁ + 1/R₂ + ... with the given values.",
-    ["Ohm\'s law","class 11","physics"]
+    ["Ohm's law","class 11","physics"]
   );
 
   q('GEN-PHY-CURRENTELECTRICITY-0193', 'Physics', 'Class 11', 'Current electricity', 'Power', 'Easy', 'single_correct',
@@ -10918,20 +10918,20 @@
     ["Series/Parallel resistors","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0195', 'Physics', 'Class 11', 'Current electricity', 'Ohm\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0195', 'Physics', 'Class 11', 'Current electricity', 'Ohm's law', 'Easy', 'single_correct',
     [],
     ["42.52","81.91","27.12","48.69"],
     ["A"],
     "Using Parallel: 1/R = 1/R₁ + 1/R₂ + ...: Apply the formula Parallel: 1/R = 1/R₁ + 1/R₂ + ... with the given values.",
-    ["Ohm\'s law","class 11","physics"]
+    ["Ohm's law","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0196', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff\'s laws', 'Easy', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0196', 'Physics', 'Class 11', 'Current electricity', 'Kirchhoff's laws', 'Easy', 'single_correct',
     ["A current of {I} A flows through a resistor of {R} Ω. Find the potential difference.","A {V} V battery is connected across a resistor. If the current is {I} A, find the resistance."],
     ["85.93","61.74","73.12","94.38"],
     ["B"],
     "Using V = IR: Apply the formula V = IR with the given values.",
-    ["Kirchhoff\'s laws","class 11","physics"]
+    ["Kirchhoff's laws","class 11","physics"]
   );
 
   q('GEN-PHY-CURRENTELECTRICITY-0197', 'Physics', 'Class 11', 'Current electricity', 'Power', 'Easy', 'single_correct',
@@ -10958,12 +10958,12 @@
     ["Series/Parallel resistors","class 11","physics"]
   );
 
-  q('GEN-PHY-CURRENTELECTRICITY-0200', 'Physics', 'Class 11', 'Current electricity', 'Ohm\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-CURRENTELECTRICITY-0200', 'Physics', 'Class 11', 'Current electricity', 'Ohm's law', 'Easy', 'single_correct',
     [],
     ["36.75","51.09","36.55","36.52"],
     ["A"],
     "Using Parallel: 1/R = 1/R₁ + 1/R₂ + ...: Apply the formula Parallel: 1/R = 1/R₁ + 1/R₂ + ... with the given values.",
-    ["Ohm\'s law","class 11","physics"]
+    ["Ohm's law","class 11","physics"]
   );
 
   q('GEN-PHY-ELECTROSTATICS-0201', 'Physics', 'Class 11', 'Electrostatics', 'Electric field', 'Medium', 'single_correct',
@@ -10974,20 +10974,20 @@
     ["Electric field","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0202', 'Physics', 'Class 11', 'Electrostatics', 'Gauss\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0202', 'Physics', 'Class 11', 'Electrostatics', 'Gauss's law', 'Medium', 'single_correct',
     [],
     ["56.84","112.15","97.87","38.00"],
     ["A"],
     "Using F = kq₁q₂/r²: Apply the formula F = kq₁q₂/r² with the given values.",
-    ["Gauss\'s law","class 11","physics"]
+    ["Gauss's law","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0203', 'Physics', 'Class 11', 'Electrostatics', 'Gauss\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0203', 'Physics', 'Class 11', 'Electrostatics', 'Gauss's law', 'Hard', 'single_correct',
     [],
     ["30.75","36.60","33.42","21.21"],
     ["C"],
     "Using Parallel plate: C = ε₀A/d: Apply the formula Parallel plate: C = ε₀A/d with the given values.",
-    ["Gauss\'s law","class 11","physics"]
+    ["Gauss's law","class 11","physics"]
   );
 
   q('GEN-PHY-ELECTROSTATICS-0204', 'Physics', 'Class 11', 'Electrostatics', 'Capacitance', 'Medium', 'single_correct',
@@ -11006,12 +11006,12 @@
     ["Electric potential","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0206', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0206', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb's law', 'Easy', 'single_correct',
     [],
     ["77.00","65.25","91.31","85.46"],
     ["C"],
     "Using Parallel plate: C = ε₀A/d: Apply the formula Parallel plate: C = ε₀A/d with the given values.",
-    ["Coulomb\'s law","class 11","physics"]
+    ["Coulomb's law","class 11","physics"]
   );
 
   q('GEN-PHY-ELECTROSTATICS-0207', 'Physics', 'Class 11', 'Electrostatics', 'Electric field', 'Easy', 'single_correct',
@@ -11022,28 +11022,28 @@
     ["Electric field","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0208', 'Physics', 'Class 11', 'Electrostatics', 'Gauss\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0208', 'Physics', 'Class 11', 'Electrostatics', 'Gauss's law', 'Hard', 'single_correct',
     [],
     ["93.13","159.33","85.37","87.11"],
     ["A"],
     "Using V = kq/r: Apply the formula V = kq/r with the given values.",
-    ["Gauss\'s law","class 11","physics"]
+    ["Gauss's law","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0209', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0209', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb's law', 'Easy', 'single_correct',
     [],
     ["9.83","18.21","4.93","7.09"],
     ["A"],
     "Using Parallel plate: C = ε₀A/d: Apply the formula Parallel plate: C = ε₀A/d with the given values.",
-    ["Coulomb\'s law","class 11","physics"]
+    ["Coulomb's law","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0210', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0210', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb's law', 'Hard', 'single_correct',
     [],
     ["19.91","11.54","13.97","35.93"],
     ["B"],
     "Using F = kq₁q₂/r²: Apply the formula F = kq₁q₂/r² with the given values.",
-    ["Coulomb\'s law","class 11","physics"]
+    ["Coulomb's law","class 11","physics"]
   );
 
   q('GEN-PHY-ELECTROSTATICS-0211', 'Physics', 'Class 11', 'Electrostatics', 'Capacitance', 'Hard', 'single_correct',
@@ -11062,12 +11062,12 @@
     ["Electric potential","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0213', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0213', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb's law', 'Medium', 'single_correct',
     [],
     ["20.41","27.75","17.88","33.25"],
     ["C"],
     "Using Energy = ½CV² = ½QV = Q²/2C: Apply the formula Energy = ½CV² = ½QV = Q²/2C with the given values.",
-    ["Coulomb\'s law","class 11","physics"]
+    ["Coulomb's law","class 11","physics"]
   );
 
   q('GEN-PHY-ELECTROSTATICS-0214', 'Physics', 'Class 11', 'Electrostatics', 'Electric potential', 'Easy', 'single_correct',
@@ -11110,36 +11110,36 @@
     ["Electric potential","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0219', 'Physics', 'Class 11', 'Electrostatics', 'Gauss\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0219', 'Physics', 'Class 11', 'Electrostatics', 'Gauss's law', 'Hard', 'single_correct',
     [],
     ["55.10","54.34","32.86","74.72"],
     ["D"],
     "Using Energy = ½CV² = ½QV = Q²/2C: Apply the formula Energy = ½CV² = ½QV = Q²/2C with the given values.",
-    ["Gauss\'s law","class 11","physics"]
+    ["Gauss's law","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0220', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0220', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb's law', 'Hard', 'single_correct',
     [],
     ["47.70","89.17","63.91","91.76"],
     ["D"],
     "Using F = kq₁q₂/r²: Apply the formula F = kq₁q₂/r² with the given values.",
-    ["Coulomb\'s law","class 11","physics"]
+    ["Coulomb's law","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0221', 'Physics', 'Class 11', 'Electrostatics', 'Gauss\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0221', 'Physics', 'Class 11', 'Electrostatics', 'Gauss's law', 'Medium', 'single_correct',
     [],
     ["25.03","34.53","38.55","47.47"],
     ["C"],
     "Using Energy = ½CV² = ½QV = Q²/2C: Apply the formula Energy = ½CV² = ½QV = Q²/2C with the given values.",
-    ["Gauss\'s law","class 11","physics"]
+    ["Gauss's law","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0222', 'Physics', 'Class 11', 'Electrostatics', 'Gauss\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0222', 'Physics', 'Class 11', 'Electrostatics', 'Gauss's law', 'Medium', 'single_correct',
     [],
     ["37.74","40.25","61.08","64.85"],
     ["D"],
     "Using Parallel plate: C = ε₀A/d: Apply the formula Parallel plate: C = ε₀A/d with the given values.",
-    ["Gauss\'s law","class 11","physics"]
+    ["Gauss's law","class 11","physics"]
   );
 
   q('GEN-PHY-ELECTROSTATICS-0223', 'Physics', 'Class 11', 'Electrostatics', 'Capacitance', 'Medium', 'single_correct',
@@ -11150,20 +11150,20 @@
     ["Capacitance","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0224', 'Physics', 'Class 11', 'Electrostatics', 'Gauss\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0224', 'Physics', 'Class 11', 'Electrostatics', 'Gauss's law', 'Medium', 'single_correct',
     [],
     ["88.70","149.32","100.63","158.45"],
     ["D"],
     "Using Energy = ½CV² = ½QV = Q²/2C: Apply the formula Energy = ½CV² = ½QV = Q²/2C with the given values.",
-    ["Gauss\'s law","class 11","physics"]
+    ["Gauss's law","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0225', 'Physics', 'Class 11', 'Electrostatics', 'Gauss\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0225', 'Physics', 'Class 11', 'Electrostatics', 'Gauss's law', 'Easy', 'single_correct',
     [],
     ["93.17","63.73","77.43","100.30"],
     ["C"],
     "Using Energy = ½CV² = ½QV = Q²/2C: Apply the formula Energy = ½CV² = ½QV = Q²/2C with the given values.",
-    ["Gauss\'s law","class 11","physics"]
+    ["Gauss's law","class 11","physics"]
   );
 
   q('GEN-PHY-ELECTROSTATICS-0226', 'Physics', 'Class 11', 'Electrostatics', 'Capacitance', 'Hard', 'single_correct',
@@ -11182,28 +11182,28 @@
     ["Electric field","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0228', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0228', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb's law', 'Medium', 'single_correct',
     [],
     ["80.99","137.08","79.82","105.15"],
     ["B"],
     "Using Energy = ½CV² = ½QV = Q²/2C: Apply the formula Energy = ½CV² = ½QV = Q²/2C with the given values.",
-    ["Coulomb\'s law","class 11","physics"]
+    ["Coulomb's law","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0229', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0229', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb's law', 'Medium', 'single_correct',
     [],
     ["62.62","99.53","120.79","52.40"],
     ["C"],
     "Using E = kq/r²: Apply the formula E = kq/r² with the given values.",
-    ["Coulomb\'s law","class 11","physics"]
+    ["Coulomb's law","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0230', 'Physics', 'Class 11', 'Electrostatics', 'Gauss\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0230', 'Physics', 'Class 11', 'Electrostatics', 'Gauss's law', 'Medium', 'single_correct',
     [],
     ["12.09","17.42","7.37","22.92"],
     ["A"],
     "Using C = Q/V: Apply the formula C = Q/V with the given values.",
-    ["Gauss\'s law","class 11","physics"]
+    ["Gauss's law","class 11","physics"]
   );
 
   q('GEN-PHY-ELECTROSTATICS-0231', 'Physics', 'Class 11', 'Electrostatics', 'Electric field', 'Medium', 'single_correct',
@@ -11222,20 +11222,20 @@
     ["Electric field","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0233', 'Physics', 'Class 11', 'Electrostatics', 'Gauss\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0233', 'Physics', 'Class 11', 'Electrostatics', 'Gauss's law', 'Easy', 'single_correct',
     [],
     ["91.96","161.65","115.09","172.03"],
     ["D"],
     "Using Energy = ½CV² = ½QV = Q²/2C: Apply the formula Energy = ½CV² = ½QV = Q²/2C with the given values.",
-    ["Gauss\'s law","class 11","physics"]
+    ["Gauss's law","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0234', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0234', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb's law', 'Hard', 'single_correct',
     [],
     ["11.35","14.95","13.40","13.12"],
     ["D"],
     "Using Energy = ½CV² = ½QV = Q²/2C: Apply the formula Energy = ½CV² = ½QV = Q²/2C with the given values.",
-    ["Coulomb\'s law","class 11","physics"]
+    ["Coulomb's law","class 11","physics"]
   );
 
   q('GEN-PHY-ELECTROSTATICS-0235', 'Physics', 'Class 11', 'Electrostatics', 'Electric potential', 'Hard', 'single_correct',
@@ -11286,12 +11286,12 @@
     ["Capacitance","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0241', 'Physics', 'Class 11', 'Electrostatics', 'Gauss\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0241', 'Physics', 'Class 11', 'Electrostatics', 'Gauss's law', 'Hard', 'single_correct',
     [],
     ["78.22","75.22","136.16","44.21"],
     ["C"],
     "Using F = kq₁q₂/r²: Apply the formula F = kq₁q₂/r² with the given values.",
-    ["Gauss\'s law","class 11","physics"]
+    ["Gauss's law","class 11","physics"]
   );
 
   q('GEN-PHY-ELECTROSTATICS-0242', 'Physics', 'Class 11', 'Electrostatics', 'Electric field', 'Hard', 'single_correct',
@@ -11310,12 +11310,12 @@
     ["Electric field","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0244', 'Physics', 'Class 11', 'Electrostatics', 'Gauss\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0244', 'Physics', 'Class 11', 'Electrostatics', 'Gauss's law', 'Easy', 'single_correct',
     [],
     ["77.71","135.47","149.95","129.42"],
     ["A"],
     "Using E = kq/r²: Apply the formula E = kq/r² with the given values.",
-    ["Gauss\'s law","class 11","physics"]
+    ["Gauss's law","class 11","physics"]
   );
 
   q('GEN-PHY-ELECTROSTATICS-0245', 'Physics', 'Class 11', 'Electrostatics', 'Electric potential', 'Easy', 'single_correct',
@@ -11350,12 +11350,12 @@
     ["Capacitance","class 11","physics"]
   );
 
-  q('GEN-PHY-ELECTROSTATICS-0249', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-ELECTROSTATICS-0249', 'Physics', 'Class 11', 'Electrostatics', 'Coulomb's law', 'Easy', 'single_correct',
     [],
     ["52.33","69.82","63.36","78.88"],
     ["A"],
     "Using V = kq/r: Apply the formula V = kq/r with the given values.",
-    ["Coulomb\'s law","class 11","physics"]
+    ["Coulomb's law","class 11","physics"]
   );
 
   q('GEN-PHY-ELECTROSTATICS-0250', 'Physics', 'Class 11', 'Electrostatics', 'Electric potential', 'Medium', 'single_correct',
@@ -11798,12 +11798,12 @@
     ["Biot-Savart law","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0305', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0305', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Hard', 'single_correct',
     [],
     ["51.26","81.33","102.51","80.93"],
     ["D"],
     "Using τ = mB sinθ: Apply the formula τ = mB sinθ with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
   q('GEN-PHY-MAGNETICEFFECTSOFCUR-0306', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Force on moving charge', 'Medium', 'single_correct',
@@ -11822,12 +11822,12 @@
     ["Force on current","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0308', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0308', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Medium', 'single_correct',
     [],
     ["40.57","39.27","71.93","80.23"],
     ["B"],
     "Using F = BIl sinθ: Apply the formula F = BIl sinθ with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
   q('GEN-PHY-MAGNETICEFFECTSOFCUR-0309', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Biot-Savart law', 'Easy', 'single_correct',
@@ -11838,12 +11838,12 @@
     ["Biot-Savart law","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0310', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0310', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Medium', 'single_correct',
     [],
     ["69.09","89.76","79.77","76.27"],
     ["D"],
     "Using B = μ₀nI (solenoid): Apply the formula B = μ₀nI (solenoid) with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
   q('GEN-PHY-MAGNETICEFFECTSOFCUR-0311', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Force on current', 'Hard', 'single_correct',
@@ -11878,12 +11878,12 @@
     ["Force on current","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0315', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0315', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Hard', 'single_correct',
     [],
     ["59.09","31.46","51.38","74.92"],
     ["D"],
     "Using F = BIl sinθ: Apply the formula F = BIl sinθ with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
   q('GEN-PHY-MAGNETICEFFECTSOFCUR-0316', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Biot-Savart law', 'Medium', 'single_correct',
@@ -11934,28 +11934,28 @@
     ["Force on moving charge","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0322', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0322', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Medium', 'single_correct',
     [],
     ["59.49","67.71","68.04","64.05"],
     ["D"],
     "Using τ = mB sinθ: Apply the formula τ = mB sinθ with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0323', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0323', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Easy', 'single_correct',
     [],
     ["7.27","10.38","4.09","12.47"],
     ["C"],
     "Using τ = mB sinθ: Apply the formula τ = mB sinθ with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0324', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0324', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Easy', 'single_correct',
     [],
     ["16.88","19.15","8.57","19.23"],
     ["B"],
     "Using τ = mB sinθ: Apply the formula τ = mB sinθ with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
   q('GEN-PHY-MAGNETICEFFECTSOFCUR-0325', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Force on moving charge', 'Medium', 'single_correct',
@@ -11966,28 +11966,28 @@
     ["Force on moving charge","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0326', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0326', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Hard', 'single_correct',
     [],
     ["61.76","56.10","43.04","117.39"],
     ["B"],
     "Using F = BIl sinθ: Apply the formula F = BIl sinθ with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0327', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0327', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Hard', 'single_correct',
     ["A charge of {q} C moves at {v} m/s perpendicular to a magnetic field of {B} T. Find the force.","A charge {q} C moving at {v} m/s at angle {θ}° to a field {B} T experiences force {F} N. Find {θ}."],
     ["57.27","54.13","29.36","76.70"],
     ["C"],
     "Using F = qvB sinθ: Apply the formula F = qvB sinθ with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0328', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Hard', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0328', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Hard', 'single_correct',
     [],
     ["32.43","52.27","52.34","19.39"],
     ["B"],
     "Using B = μ₀nI (solenoid): Apply the formula B = μ₀nI (solenoid) with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
   q('GEN-PHY-MAGNETICEFFECTSOFCUR-0329', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Force on moving charge', 'Medium', 'single_correct',
@@ -12006,12 +12006,12 @@
     ["Force on moving charge","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0331', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0331', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Easy', 'single_correct',
     [],
     ["90.99","124.87","180.43","164.01"],
     ["B"],
     "Using B = μ₀I/2πr: Apply the formula B = μ₀I/2πr with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
   q('GEN-PHY-MAGNETICEFFECTSOFCUR-0332', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Force on current', 'Easy', 'single_correct',
@@ -12022,12 +12022,12 @@
     ["Force on current","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0333', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0333', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Easy', 'single_correct',
     [],
     ["4.37","5.26","6.15","8.04"],
     ["C"],
     "Using B = μ₀nI (solenoid): Apply the formula B = μ₀nI (solenoid) with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
   q('GEN-PHY-MAGNETICEFFECTSOFCUR-0334', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Biot-Savart law', 'Medium', 'single_correct',
@@ -12102,20 +12102,20 @@
     ["Force on moving charge","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0343', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Easy', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0343', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Easy', 'single_correct',
     [],
     ["18.58","32.50","12.95","20.72"],
     ["C"],
     "Using B = μ₀I/2πr: Apply the formula B = μ₀I/2πr with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0344', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0344', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Medium', 'single_correct',
     ["A charge of {q} C moves at {v} m/s perpendicular to a magnetic field of {B} T. Find the force.","A charge {q} C moving at {v} m/s at angle {θ}° to a field {B} T experiences force {F} N. Find {θ}."],
     ["78.41","106.82","48.50","41.22"],
     ["C"],
     "Using F = qvB sinθ: Apply the formula F = qvB sinθ with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
   q('GEN-PHY-MAGNETICEFFECTSOFCUR-0345', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Force on current', 'Medium', 'single_correct',
@@ -12150,12 +12150,12 @@
     ["Magnetic moment","class 11","physics"]
   );
 
-  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0349', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere\'s law', 'Medium', 'single_correct',
+  q('GEN-PHY-MAGNETICEFFECTSOFCUR-0349', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Ampere's law', 'Medium', 'single_correct',
     ["A charge of {q} C moves at {v} m/s perpendicular to a magnetic field of {B} T. Find the force.","A charge {q} C moving at {v} m/s at angle {θ}° to a field {B} T experiences force {F} N. Find {θ}."],
     ["100.30","90.63","129.93","183.08"],
     ["D"],
     "Using F = qvB sinθ: Apply the formula F = qvB sinθ with the given values.",
-    ["Ampere\'s law","class 11","physics"]
+    ["Ampere's law","class 11","physics"]
   );
 
   q('GEN-PHY-MAGNETICEFFECTSOFCUR-0350', 'Physics', 'Class 11', 'Magnetic Effects of Current and Magnetism', 'Force on moving charge', 'Hard', 'single_correct',
@@ -12982,20 +12982,20 @@
     ["Surface tension","class 11","physics"]
   );
 
-  q('GEN-PHY-PROPERTIESOFSOLIDSAN-0453', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Young\'s modulus', 'Medium', 'single_correct',
+  q('GEN-PHY-PROPERTIESOFSOLIDSAN-0453', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Young's modulus', 'Medium', 'single_correct',
     [],
     ["97.85","153.66","174.34","184.83"],
     ["C"],
     "Using P = F/A: Apply the formula P = F/A with the given values.",
-    ["Young\'s modulus","class 11","physics"]
+    ["Young's modulus","class 11","physics"]
   );
 
-  q('GEN-PHY-PROPERTIESOFSOLIDSAN-0454', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Young\'s modulus', 'Hard', 'single_correct',
+  q('GEN-PHY-PROPERTIESOFSOLIDSAN-0454', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Young's modulus', 'Hard', 'single_correct',
     [],
     ["2.82","4.67","1.92","4.74"],
     ["A"],
     "Using Stress = F/A: Apply the formula Stress = F/A with the given values.",
-    ["Young\'s modulus","class 11","physics"]
+    ["Young's modulus","class 11","physics"]
   );
 
   q('GEN-PHY-PROPERTIESOFSOLIDSAN-0455', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Buoyancy', 'Hard', 'single_correct',
@@ -13086,12 +13086,12 @@
     ["Pressure","class 11","physics"]
   );
 
-  q('GEN-PHY-PROPERTIESOFSOLIDSAN-0466', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Young\'s modulus', 'Hard', 'single_correct',
+  q('GEN-PHY-PROPERTIESOFSOLIDSAN-0466', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Young's modulus', 'Hard', 'single_correct',
     [],
     ["29.84","31.44","50.38","20.78"],
     ["B"],
     "Using Stress = F/A: Apply the formula Stress = F/A with the given values.",
-    ["Young\'s modulus","class 11","physics"]
+    ["Young's modulus","class 11","physics"]
   );
 
   q('GEN-PHY-PROPERTIESOFSOLIDSAN-0467', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Viscosity', 'Medium', 'single_correct',
@@ -13158,12 +13158,12 @@
     ["Viscosity","class 11","physics"]
   );
 
-  q('GEN-PHY-PROPERTIESOFSOLIDSAN-0475', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Young\'s modulus', 'Medium', 'single_correct',
+  q('GEN-PHY-PROPERTIESOFSOLIDSAN-0475', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Young's modulus', 'Medium', 'single_correct',
     [],
     ["46.84","36.46","80.36","78.49"],
     ["D"],
     "Using Buoyant force = ρVg: Apply the formula Buoyant force = ρVg with the given values.",
-    ["Young\'s modulus","class 11","physics"]
+    ["Young's modulus","class 11","physics"]
   );
 
   q('GEN-PHY-PROPERTIESOFSOLIDSAN-0476', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Buoyancy', 'Hard', 'single_correct',
@@ -13262,12 +13262,12 @@
     ["Stress-strain","class 11","physics"]
   );
 
-  q('GEN-PHY-PROPERTIESOFSOLIDSAN-0488', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Young\'s modulus', 'Hard', 'single_correct',
+  q('GEN-PHY-PROPERTIESOFSOLIDSAN-0488', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Young's modulus', 'Hard', 'single_correct',
     [],
     ["80.00","42.39","44.44","106.63"],
     ["C"],
     "Using P = P₀ + ρgh: Apply the formula P = P₀ + ρgh with the given values.",
-    ["Young\'s modulus","class 11","physics"]
+    ["Young's modulus","class 11","physics"]
   );
 
   q('GEN-PHY-PROPERTIESOFSOLIDSAN-0489', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Viscosity', 'Medium', 'single_correct',
@@ -13318,12 +13318,12 @@
     ["Stress-strain","class 11","physics"]
   );
 
-  q('GEN-PHY-PROPERTIESOFSOLIDSAN-0495', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Young\'s modulus', 'Hard', 'single_correct',
+  q('GEN-PHY-PROPERTIESOFSOLIDSAN-0495', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Young's modulus', 'Hard', 'single_correct',
     [],
     ["86.43","149.15","172.43","152.37"],
     ["B"],
     "Using Stress = F/A: Apply the formula Stress = F/A with the given values.",
-    ["Young\'s modulus","class 11","physics"]
+    ["Young's modulus","class 11","physics"]
   );
 
   q('GEN-PHY-PROPERTIESOFSOLIDSAN-0496', 'Physics', 'Class 11', 'Properties of Solids and Fluids', 'Viscosity', 'Medium', 'single_correct',
@@ -13366,5 +13366,3 @@
     ["Pressure","class 11","physics"]
   );
 
-  });
-window.__JEE_CLASS11_ADDITIONAL_PHYSICS__ = QS;

@@ -9350,28 +9350,28 @@
   console.log('Chemistry questions loaded:', QS.length);
 })();
 
-  q('GEN-CHE-SOLUTIONS-0001', 'Chemistry', 'Class 11', 'solutions', 'Henry\'s law', 'Easy', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0001', 'Chemistry', 'Class 11', 'solutions', 'Henry's law', 'Easy', 'single_correct',
     [],
     ["71.07","123.67","128.02","116.65"],
     ["B"],
     "Using ΔTb = iKbm: Apply the formula ΔTb = iKbm with the given values.",
-    ["Henry\'s law","class 11","chemistry"]
+    ["Henry's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0002', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Easy', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0002', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Easy', 'single_correct',
     [],
     ["22.56","19.68","41.68","43.80"],
     ["A"],
     "Using π = iCRT: Apply the formula π = iCRT with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0003', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0003', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Medium', 'single_correct',
     [],
     ["28.51","21.13","38.41","51.23"],
     ["A"],
     "Using ΔTb = iKbm: Apply the formula ΔTb = iKbm with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
   q('GEN-CHE-SOLUTIONS-0004', 'Chemistry', 'Class 11', 'solutions', 'Colligative properties', 'Easy', 'single_correct',
@@ -9382,36 +9382,36 @@
     ["Colligative properties","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0005', 'Chemistry', 'Class 11', 'solutions', 'Raoult\'s law', 'Hard', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0005', 'Chemistry', 'Class 11', 'solutions', 'Raoult's law', 'Hard', 'single_correct',
     [],
     ["11.54","22.89","11.47","18.11"],
     ["C"],
     "Using π = iCRT: Apply the formula π = iCRT with the given values.",
-    ["Raoult\'s law","class 11","chemistry"]
+    ["Raoult's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0006', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0006', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Medium', 'single_correct',
     [],
     ["46.10","54.72","71.49","72.82"],
     ["A"],
     "Using ΔTf = iKfm: Apply the formula ΔTf = iKfm with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0007', 'Chemistry', 'Class 11', 'solutions', 'Henry\'s law', 'Easy', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0007', 'Chemistry', 'Class 11', 'solutions', 'Henry's law', 'Easy', 'single_correct',
     [],
     ["62.64","85.25","90.00","60.32"],
     ["C"],
     "Using ΔTf = iKfm: Apply the formula ΔTf = iKfm with the given values.",
-    ["Henry\'s law","class 11","chemistry"]
+    ["Henry's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0008', 'Chemistry', 'Class 11', 'solutions', 'Henry\'s law', 'Hard', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0008', 'Chemistry', 'Class 11', 'solutions', 'Henry's law', 'Hard', 'single_correct',
     [],
     ["71.28","39.44","106.24","67.95"],
     ["B"],
     "Using ΔTb = iKbm: Apply the formula ΔTb = iKbm with the given values.",
-    ["Henry\'s law","class 11","chemistry"]
+    ["Henry's law","class 11","chemistry"]
   );
 
   q('GEN-CHE-SOLUTIONS-0009', 'Chemistry', 'Class 11', 'solutions', 'Colligative properties', 'Medium', 'single_correct',
@@ -9422,20 +9422,20 @@
     ["Colligative properties","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0010', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Hard', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0010', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Hard', 'single_correct',
     [],
     ["83.98","43.45","152.74","166.27"],
     ["A"],
     "Using ΔTb = iKbm: Apply the formula ΔTb = iKbm with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0011', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0011', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Medium', 'single_correct',
     [],
     ["86.81","79.56","139.06","166.17"],
     ["C"],
     "Using ΔTf = iKfm: Apply the formula ΔTf = iKfm with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
   q('GEN-CHE-SOLUTIONS-0012', 'Chemistry', 'Class 11', 'solutions', 'Colligative properties', 'Hard', 'single_correct',
@@ -9454,20 +9454,20 @@
     ["Colligative properties","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0014', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0014', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Medium', 'single_correct',
     [],
     ["57.03","31.29","64.14","50.53"],
     ["B"],
     "Using π = iCRT: Apply the formula π = iCRT with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0015', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0015', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Medium', 'single_correct',
     [],
     ["49.33","79.06","32.58","31.92"],
     ["C"],
     "Using ΔTb = iKbm: Apply the formula ΔTb = iKbm with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
   q('GEN-CHE-SOLUTIONS-0016', 'Chemistry', 'Class 11', 'solutions', 'Colligative properties', 'Medium', 'single_correct',
@@ -9494,28 +9494,28 @@
     ["Colligative properties","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0019', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Easy', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0019', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Easy', 'single_correct',
     [],
     ["75.65","58.39","55.11","74.45"],
     ["C"],
     "Using π = iCRT: Apply the formula π = iCRT with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0020', 'Chemistry', 'Class 11', 'solutions', 'Raoult\'s law', 'Hard', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0020', 'Chemistry', 'Class 11', 'solutions', 'Raoult's law', 'Hard', 'single_correct',
     [],
     ["53.64","27.88","33.99","62.12"],
     ["D"],
     "Using ΔTb = iKbm: Apply the formula ΔTb = iKbm with the given values.",
-    ["Raoult\'s law","class 11","chemistry"]
+    ["Raoult's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0021', 'Chemistry', 'Class 11', 'solutions', 'Henry\'s law', 'Easy', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0021', 'Chemistry', 'Class 11', 'solutions', 'Henry's law', 'Easy', 'single_correct',
     [],
     ["78.91","122.87","145.49","144.67"],
     ["D"],
     "Using p = p°x: Apply the formula p = p°x with the given values.",
-    ["Henry\'s law","class 11","chemistry"]
+    ["Henry's law","class 11","chemistry"]
   );
 
   q('GEN-CHE-SOLUTIONS-0022', 'Chemistry', 'Class 11', 'solutions', 'Colligative properties', 'Medium', 'single_correct',
@@ -9534,44 +9534,44 @@
     ["Colligative properties","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0024', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Easy', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0024', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Easy', 'single_correct',
     [],
     ["42.76","71.94","71.71","43.74"],
     ["D"],
     "Using π = iCRT: Apply the formula π = iCRT with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0025', 'Chemistry', 'Class 11', 'solutions', 'Raoult\'s law', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0025', 'Chemistry', 'Class 11', 'solutions', 'Raoult's law', 'Medium', 'single_correct',
     [],
     ["32.03","52.20","35.60","55.83"],
     ["B"],
     "Using ΔTf = iKfm: Apply the formula ΔTf = iKfm with the given values.",
-    ["Raoult\'s law","class 11","chemistry"]
+    ["Raoult's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0026', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Hard', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0026', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Hard', 'single_correct',
     [],
     ["52.18","59.88","88.42","50.76"],
     ["D"],
     "Using ΔTf = iKfm: Apply the formula ΔTf = iKfm with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0027', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Easy', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0027', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Easy', 'single_correct',
     [],
     ["6.25","9.32","8.45","7.58"],
     ["D"],
     "Using ΔTb = iKbm: Apply the formula ΔTb = iKbm with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0028', 'Chemistry', 'Class 11', 'solutions', 'Henry\'s law', 'Hard', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0028', 'Chemistry', 'Class 11', 'solutions', 'Henry's law', 'Hard', 'single_correct',
     [],
     ["79.73","140.77","100.44","56.99"],
     ["D"],
     "Using p = p°x: Apply the formula p = p°x with the given values.",
-    ["Henry\'s law","class 11","chemistry"]
+    ["Henry's law","class 11","chemistry"]
   );
 
   q('GEN-CHE-SOLUTIONS-0029', 'Chemistry', 'Class 11', 'solutions', 'Colligative properties', 'Medium', 'single_correct',
@@ -9582,44 +9582,44 @@
     ["Colligative properties","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0030', 'Chemistry', 'Class 11', 'solutions', 'Raoult\'s law', 'Easy', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0030', 'Chemistry', 'Class 11', 'solutions', 'Raoult's law', 'Easy', 'single_correct',
     [],
     ["48.05","68.92","65.68","47.99"],
     ["C"],
     "Using ΔTb = iKbm: Apply the formula ΔTb = iKbm with the given values.",
-    ["Raoult\'s law","class 11","chemistry"]
+    ["Raoult's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0031', 'Chemistry', 'Class 11', 'solutions', 'Henry\'s law', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0031', 'Chemistry', 'Class 11', 'solutions', 'Henry's law', 'Medium', 'single_correct',
     [],
     ["73.93","60.17","123.41","73.92"],
     ["A"],
     "Using p = p°x: Apply the formula p = p°x with the given values.",
-    ["Henry\'s law","class 11","chemistry"]
+    ["Henry's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0032', 'Chemistry', 'Class 11', 'solutions', 'Raoult\'s law', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0032', 'Chemistry', 'Class 11', 'solutions', 'Raoult's law', 'Medium', 'single_correct',
     [],
     ["83.91","164.47","117.41","160.34"],
     ["A"],
     "Using π = iCRT: Apply the formula π = iCRT with the given values.",
-    ["Raoult\'s law","class 11","chemistry"]
+    ["Raoult's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0033', 'Chemistry', 'Class 11', 'solutions', 'Raoult\'s law', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0033', 'Chemistry', 'Class 11', 'solutions', 'Raoult's law', 'Medium', 'single_correct',
     [],
     ["65.77","118.27","105.75","48.10"],
     ["D"],
     "Using ΔTb = iKbm: Apply the formula ΔTb = iKbm with the given values.",
-    ["Raoult\'s law","class 11","chemistry"]
+    ["Raoult's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0034', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Easy', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0034', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Easy', 'single_correct',
     [],
     ["37.03","51.11","57.13","35.11"],
     ["C"],
     "Using ΔTb = iKbm: Apply the formula ΔTb = iKbm with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
   q('GEN-CHE-SOLUTIONS-0035', 'Chemistry', 'Class 11', 'solutions', 'Colligative properties', 'Hard', 'single_correct',
@@ -9630,100 +9630,100 @@
     ["Colligative properties","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0036', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0036', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Medium', 'single_correct',
     [],
     ["34.50","57.53","42.33","46.47"],
     ["A"],
     "Using ΔTb = iKbm: Apply the formula ΔTb = iKbm with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0037', 'Chemistry', 'Class 11', 'solutions', 'Henry\'s law', 'Hard', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0037', 'Chemistry', 'Class 11', 'solutions', 'Henry's law', 'Hard', 'single_correct',
     [],
     ["40.72","72.89","45.56","30.53"],
     ["C"],
     "Using p = p°x: Apply the formula p = p°x with the given values.",
-    ["Henry\'s law","class 11","chemistry"]
+    ["Henry's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0038', 'Chemistry', 'Class 11', 'solutions', 'Henry\'s law', 'Hard', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0038', 'Chemistry', 'Class 11', 'solutions', 'Henry's law', 'Hard', 'single_correct',
     [],
     ["65.15","36.15","72.14","60.83"],
     ["C"],
     "Using p = p°x: Apply the formula p = p°x with the given values.",
-    ["Henry\'s law","class 11","chemistry"]
+    ["Henry's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0039', 'Chemistry', 'Class 11', 'solutions', 'Raoult\'s law', 'Easy', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0039', 'Chemistry', 'Class 11', 'solutions', 'Raoult's law', 'Easy', 'single_correct',
     [],
     ["69.72","55.50","88.61","72.67"],
     ["D"],
     "Using p = p°x: Apply the formula p = p°x with the given values.",
-    ["Raoult\'s law","class 11","chemistry"]
+    ["Raoult's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0040', 'Chemistry', 'Class 11', 'solutions', 'Henry\'s law', 'Hard', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0040', 'Chemistry', 'Class 11', 'solutions', 'Henry's law', 'Hard', 'single_correct',
     [],
     ["23.47","19.27","13.30","33.20"],
     ["C"],
     "Using π = iCRT: Apply the formula π = iCRT with the given values.",
-    ["Henry\'s law","class 11","chemistry"]
+    ["Henry's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0041', 'Chemistry', 'Class 11', 'solutions', 'Raoult\'s law', 'Easy', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0041', 'Chemistry', 'Class 11', 'solutions', 'Raoult's law', 'Easy', 'single_correct',
     [],
     ["9.71","15.05","17.54","8.70"],
     ["B"],
     "Using π = iCRT: Apply the formula π = iCRT with the given values.",
-    ["Raoult\'s law","class 11","chemistry"]
+    ["Raoult's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0042', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0042', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Medium', 'single_correct',
     [],
     ["48.78","46.43","46.47","35.16"],
     ["C"],
     "Using p = p°x: Apply the formula p = p°x with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0043', 'Chemistry', 'Class 11', 'solutions', 'Henry\'s law', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0043', 'Chemistry', 'Class 11', 'solutions', 'Henry's law', 'Medium', 'single_correct',
     [],
     ["23.90","26.09","30.00","27.80"],
     ["B"],
     "Using π = iCRT: Apply the formula π = iCRT with the given values.",
-    ["Henry\'s law","class 11","chemistry"]
+    ["Henry's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0044', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0044', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Medium', 'single_correct',
     [],
     ["16.48","19.52","25.56","27.41"],
     ["B"],
     "Using ΔTb = iKbm: Apply the formula ΔTb = iKbm with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0045', 'Chemistry', 'Class 11', 'solutions', 'Raoult\'s law', 'Hard', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0045', 'Chemistry', 'Class 11', 'solutions', 'Raoult's law', 'Hard', 'single_correct',
     [],
     ["25.03","24.86","37.87","44.81"],
     ["D"],
     "Using ΔTf = iKfm: Apply the formula ΔTf = iKfm with the given values.",
-    ["Raoult\'s law","class 11","chemistry"]
+    ["Raoult's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0046', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Hard', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0046', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Hard', 'single_correct',
     [],
     ["36.45","52.90","62.81","53.06"],
     ["C"],
     "Using p = p°x: Apply the formula p = p°x with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0047', 'Chemistry', 'Class 11', 'solutions', 'Van\'t Hoff factor', 'Easy', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0047', 'Chemistry', 'Class 11', 'solutions', 'Van't Hoff factor', 'Easy', 'single_correct',
     [],
     ["47.28","51.03","77.00","85.94"],
     ["D"],
     "Using ΔTf = iKfm: Apply the formula ΔTf = iKfm with the given values.",
-    ["Van\'t Hoff factor","class 11","chemistry"]
+    ["Van't Hoff factor","class 11","chemistry"]
   );
 
   q('GEN-CHE-SOLUTIONS-0048', 'Chemistry', 'Class 11', 'solutions', 'Colligative properties', 'Medium', 'single_correct',
@@ -9734,20 +9734,20 @@
     ["Colligative properties","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0049', 'Chemistry', 'Class 11', 'solutions', 'Raoult\'s law', 'Medium', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0049', 'Chemistry', 'Class 11', 'solutions', 'Raoult's law', 'Medium', 'single_correct',
     [],
     ["45.66","23.43","57.22","79.92"],
     ["B"],
     "Using ΔTf = iKfm: Apply the formula ΔTf = iKfm with the given values.",
-    ["Raoult\'s law","class 11","chemistry"]
+    ["Raoult's law","class 11","chemistry"]
   );
 
-  q('GEN-CHE-SOLUTIONS-0050', 'Chemistry', 'Class 11', 'solutions', 'Henry\'s law', 'Hard', 'single_correct',
+  q('GEN-CHE-SOLUTIONS-0050', 'Chemistry', 'Class 11', 'solutions', 'Henry's law', 'Hard', 'single_correct',
     [],
     ["24.00","38.45","44.21","45.76"],
     ["D"],
     "Using π = iCRT: Apply the formula π = iCRT with the given values.",
-    ["Henry\'s law","class 11","chemistry"]
+    ["Henry's law","class 11","chemistry"]
   );
 
   q('GEN-CHE-EQUILIBRIUM-0051', 'Chemistry', 'Class 11', 'equilibrium', 'Le Chatelier', 'Easy', 'single_correct',
@@ -11750,5 +11750,3 @@
     ["Integrated rate equations","class 11","chemistry"]
   );
 
-  });
-window.__JEE_CLASS11_ADDITIONAL_CHEMISTRY__ = QS;
