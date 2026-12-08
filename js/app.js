@@ -19,53 +19,92 @@ const App = {
 
   // Initialize application
   async init() {
+    // Step 1: Initialize database (critical — if this fails, app cannot run)
+    let dbReady = false;
     try {
-      // Initialize database
       await Database.init();
-
-      // Load seed data from seed script
-      DataSeed.loadSeedData();
-
-      // Seed question bank on first launch
-      await DataSeed.seedIfEmpty();
-
-      // Seed mock tests on first launch
-      await DataSeed.seedMockTestsIfEmpty();
-
-      // Load settings
-      await this._loadSettings();
-
-      // Check for active attempts on startup
-      await this._checkActiveAttempts();
-
-      // Load question counts for dashboard
-      await this._refreshData();
-
-      // Setup router
-      this._setupRouter();
-
-      // Handle keyboard shortcuts
-      this._setupKeyboardShortcuts();
-
-      // Handle visibility change for timer
-      this._setupVisibilityHandling();
-
-      // Handle beforeunload for active test
-      this._setupBeforeUnload();
-
-      this.state.initialized = true;
-      console.log('JEE Practice Lab initialized');
-
+      dbReady = Database.ready;
+      console.log('Database initialized:', dbReady ? 'IndexedDB' : 'localStorage');
     } catch (error) {
-      console.error('Failed to initialize app:', error);
+      console.error('Database init failed:', error);
       const main = document.getElementById('mainContent');
       UI.renderErrorState(
         main,
-        'Application failed to initialize. IndexedDB may be blocked or unavailable.',
+        'Application failed to initialize. Browser storage is unavailable.',
         'Retry',
         () => location.reload()
       );
+      return;
     }
+
+    if (!dbReady) {
+      const main = document.getElementById('mainContent');
+      UI.renderErrorState(
+        main,
+        'Application failed to initialize. Browser storage is unavailable.',
+        'Retry',
+        () => location.reload()
+      );
+      return;
+    }
+
+    // Step 2: Load seed data (non-fatal if it fails)
+    try {
+      DataSeed.loadSeedData();
+      console.log('Seed data loaded:', DataSeed.QUESTIONS.length, 'questions');
+    } catch (error) {
+      console.warn('Seed data load failed:', error);
+    }
+
+    // Step 3: Seed question bank (non-fatal)
+    try {
+      await DataSeed.seedIfEmpty();
+    } catch (error) {
+      console.warn('Question seeding failed:', error);
+    }
+
+    // Step 4: Seed mock tests (non-fatal)
+    try {
+      await DataSeed.seedMockTestsIfEmpty();
+    } catch (error) {
+      console.warn('Mock test seeding failed:', error);
+    }
+
+    // Step 5: Load settings (non-fatal)
+    try {
+      await this._loadSettings();
+    } catch (error) {
+      console.warn('Settings load failed:', error);
+    }
+
+    // Step 6: Check for active attempts (non-fatal)
+    try {
+      await this._checkActiveAttempts();
+    } catch (error) {
+      console.warn('Active attempt check failed:', error);
+    }
+
+    // Step 7: Refresh data from database (non-fatal)
+    try {
+      await this._refreshData();
+    } catch (error) {
+      console.warn('Data refresh failed:', error);
+    }
+
+    // Step 8: Setup router (critical for navigation)
+    try {
+      this._setupRouter();
+    } catch (error) {
+      console.error('Router setup failed:', error);
+    }
+
+    // Step 9+: Event listeners (non-fatal)
+    try { this._setupKeyboardShortcuts(); } catch (e) { console.warn('Keyboard shortcuts failed:', e); }
+    try { this._setupVisibilityHandling(); } catch (e) { console.warn('Visibility handling failed:', e); }
+    try { this._setupBeforeUnload(); } catch (e) { console.warn('Beforeunload handler failed:', e); }
+
+    this.state.initialized = true;
+    console.log('JEE Practice Lab initialized');
   },
 
   // Load settings from database

@@ -188,18 +188,17 @@ const DataSeed = {
     }
   },
 
-  // Seed questions into localStorage. Only seeds if the questions store is empty
-  // or a version migration is required. Existing questions are never altered.
+  // Seed questions into IndexedDB/localStorage. Ensures questions are present
+  // even if a previous seed attempt failed or only partial data exists.
   async seedIfEmpty() {
     if (this._seeded) return;
-    this._seeded = true;
 
     try {
       const persistedVersion = await this._getPersistedVersion();
       const count = await Database.countQuestions();
 
       if (count === 0 && this.QUESTIONS.length > 0) {
-        console.log(`DataSeed: Seeding ${this.QUESTIONS.length} questions into localStorage`);
+        console.log(`DataSeed: Seeding ${this.QUESTIONS.length} questions into storage`);
         await Database.putQuestions(this.QUESTIONS);
         await this._setPersistedVersion(this.DATA_VERSION);
         console.log('DataSeed: Seeding complete');
@@ -213,28 +212,28 @@ const DataSeed = {
         if (needsVersionMigration || hasStalePlaceholders) {
           console.log('DataSeed: Stale/old question data detected; migrating to corrected bank');
           await this._backupProgress();
-
-          // Replace only the questions store. Settings, sets, tests, attempts,
-          // history, revision queue are preserved.
           await Database.clearStore(Schema.STORES.QUESTIONS);
           await Database.putQuestions(this.QUESTIONS);
           await this._setPersistedVersion(this.DATA_VERSION);
           console.log('DataSeed: Migration complete — stale questions replaced, user progress preserved');
         } else {
-          // Non-destructive merge: add any seed questions not already in localStorage
+          // Non-destructive merge: add any seed questions not already in storage
           const existingIds = new Set(all.map(q => q.id));
           const missing = this.QUESTIONS.filter(q => !existingIds.has(q.id));
           if (missing.length > 0) {
-            console.log(`DataSeed: Adding ${missing.length} missing expansion questions to localStorage`);
+            console.log(`DataSeed: Adding ${missing.length} missing questions to storage`);
             await Database.putQuestions(missing);
-            console.log('DataSeed: Expansion questions added');
+            console.log('DataSeed: Missing questions added');
           } else {
-            console.log(`DataSeed: All seed questions already present in localStorage`);
+            console.log(`DataSeed: All seed questions already present in storage`);
           }
         }
       }
+
+      this._seeded = true;
     } catch (error) {
       console.error('DataSeed: Seeding failed:', error);
+      // Do NOT set _seeded — allow retry on next load
     }
   },
 
