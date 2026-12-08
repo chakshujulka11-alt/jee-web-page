@@ -7118,20 +7118,20 @@
     ["Inverse","class 11","mathematics"]
   );
 
-  q('GEN-MAT-MATRICESANDDETERMINA-0055', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer's rule', 'Easy', 'single_correct',
+  q('GEN-MAT-MATRICESANDDETERMINA-0055', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer\'s rule', 'Easy', 'single_correct',
     [],
     ["41.35","48.01","57.28","81.08"],
     ["A"],
     "Using Cramer: x = Dx/D: Apply the formula Cramer: x = Dx/D with the given values.",
-    ["Cramer's rule","class 11","mathematics"]
+    ["Cramer\'s rule","class 11","mathematics"]
   );
 
-  q('GEN-MAT-MATRICESANDDETERMINA-0056', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer's rule', 'Hard', 'single_correct',
+  q('GEN-MAT-MATRICESANDDETERMINA-0056', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer\'s rule', 'Hard', 'single_correct',
     [],
     ["30.34","33.46","31.98","53.81"],
     ["C"],
     "Using det(AB) = det(A)det(B): Apply the formula det(AB) = det(A)det(B) with the given values.",
-    ["Cramer's rule","class 11","mathematics"]
+    ["Cramer\'s rule","class 11","mathematics"]
   );
 
   q('GEN-MAT-MATRICESANDDETERMINA-0057', 'Mathematics', 'Class 11', 'matrices and determinants', 'Inverse', 'Easy', 'single_correct',
@@ -7142,20 +7142,20 @@
     ["Inverse","class 11","mathematics"]
   );
 
-  q('GEN-MAT-MATRICESANDDETERMINA-0058', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer's rule', 'Medium', 'single_correct',
+  q('GEN-MAT-MATRICESANDDETERMINA-0058', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer\'s rule', 'Medium', 'single_correct',
     [],
     ["100.59","61.68","183.04","89.62"],
     ["C"],
     "Using Cramer: x = Dx/D: Apply the formula Cramer: x = Dx/D with the given values.",
-    ["Cramer's rule","class 11","mathematics"]
+    ["Cramer\'s rule","class 11","mathematics"]
   );
 
-  q('GEN-MAT-MATRICESANDDETERMINA-0059', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer's rule', 'Medium', 'single_correct',
+  q('GEN-MAT-MATRICESANDDETERMINA-0059', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer\'s rule', 'Medium', 'single_correct',
     [],
     ["89.07","96.17","78.94","47.16"],
     ["D"],
     "Using Cramer: x = Dx/D: Apply the formula Cramer: x = Dx/D with the given values.",
-    ["Cramer's rule","class 11","mathematics"]
+    ["Cramer\'s rule","class 11","mathematics"]
   );
 
   q('GEN-MAT-MATRICESANDDETERMINA-0060', 'Mathematics', 'Class 11', 'matrices and determinants', 'Matrix operations', 'Hard', 'single_correct',
@@ -7206,12 +7206,12 @@
     ["Inverse","class 11","mathematics"]
   );
 
-  q('GEN-MAT-MATRICESANDDETERMINA-0066', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer's rule', 'Easy', 'single_correct',
+  q('GEN-MAT-MATRICESANDDETERMINA-0066', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer\'s rule', 'Easy', 'single_correct',
     [],
     ["4.09","2.86","5.75","7.93"],
     ["A"],
     "Using det(AB) = det(A)det(B): Apply the formula det(AB) = det(A)det(B) with the given values.",
-    ["Cramer's rule","class 11","mathematics"]
+    ["Cramer\'s rule","class 11","mathematics"]
   );
 
   q('GEN-MAT-MATRICESANDDETERMINA-0067', 'Mathematics', 'Class 11', 'matrices and determinants', 'Inverse', 'Hard', 'single_correct',
@@ -7230,12 +7230,12 @@
     ["Eigenvalues","class 11","mathematics"]
   );
 
-  q('GEN-MAT-MATRICESANDDETERMINA-0069', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer's rule', 'Hard', 'single_correct',
+  q('GEN-MAT-MATRICESANDDETERMINA-0069', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer\'s rule', 'Hard', 'single_correct',
     [],
     ["49.24","64.41","54.53","48.10"],
     ["B"],
     "Using det(kA) = kⁿdet(A): Apply the formula det(kA) = kⁿdet(A) with the given values.",
-    ["Cramer's rule","class 11","mathematics"]
+    ["Cramer\'s rule","class 11","mathematics"]
   );
 
   q('GEN-MAT-MATRICESANDDETERMINA-0070', 'Mathematics', 'Class 11', 'matrices and determinants', 'Matrix operations', 'Easy', 'single_correct',
@@ -7358,12 +7358,12 @@
     ["Inverse","class 11","mathematics"]
   );
 
-  q('GEN-MAT-MATRICESANDDETERMINA-0085', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer's rule', 'Easy', 'single_correct',
+  q('GEN-MAT-MATRICESANDDETERMINA-0085', 'Mathematics', 'Class 11', 'matrices and determinants', 'Cramer\'s rule', 'Easy', 'single_correct',
     ["If A = [[{a},{b}],[{c},{d}]], find A⁻¹.","Find the inverse of matrix [[{a},{b}],[{c},{d}]]."],
     ["54.28","63.68","70.25","104.28"],
     ["A"],
     "Using A⁻¹ = adj(A)/det(A): Apply the formula A⁻¹ = adj(A)/det(A) with the given values.",
-    ["Cramer's rule","class 11","mathematics"]
+    ["Cramer\'s rule","class 11","mathematics"]
   );
 
   q('GEN-MAT-MATRICESANDDETERMINA-0086', 'Mathematics', 'Class 11', 'matrices and determinants', 'Eigenvalues', 'Easy', 'single_correct',
@@ -11486,3 +11486,5 @@
     ["Parametric differentiation","class 11","mathematics"]
   );
 
+  });
+window.__JEE_CLASS11_ADDITIONAL_MATHEMATICS__ = QS;
