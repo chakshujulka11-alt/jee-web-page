@@ -1,0 +1,128 @@
+/* JEE Practice Lab — Design Tokens
+   Dark Premium Command Center + Performance Intelligence
+   No gradients. No neon. No glassmorphism. Exact colour palette.
+*/
+
+:root {
+  color-scheme: dark;
+
+  /* ===== Backgrounds ===== */
+  --bg: #0D0F12;            /* Main application */
+  --surface-sidebar: #101317;  /* Sidebar */
+  --surface-header: #11151A;   /* Top navigation */
+  --surface-1: #151A20;        /* Main surface */
+  --surface-2: #1B2129;        /* Secondary surface */
+  --surface-hover: #222A34;    /* Hover surface */
+  --surface-inset: #101419;    /* Inset surface */
+
+  /* ===== Borders ===== */
+  --border: #252D37;         /* Subtle border */
+  --border-strong: #36414E;  /* Strong border */
+  --border-focus: #F28C28;   /* Focus indicator (accent) */
+
+  /* ===== Typography ===== */
+  --text-primary: #F2F4F7;   /* Primary text */
+  --text-secondary: #A6AFBA; /* Secondary text */
+  --text-muted: #707B88;     /* Muted text */
+
+  /* ===== Accent (orange) ===== */
+  --accent: #F28C28;         /* Main orange */
+  --accent-hover: #FF9B3D;   /* Orange hover */
+  --accent-pressed: #D97719; /* Orange pressed */
+  --accent-bg: #2B2118;      /* Orange muted background */
+
+  /* ===== Semantic colours ===== */
+  --success: #43B581;
+  --success-bg: #172820;
+  --warning: #E8B04B;
+  --warning-bg: #2B2417;
+  --error: #E16B6B;
+  --error-bg: #2B1B1D;
+  --info: #7FA6CC;
+  --info-bg: #19232D;
+
+  /* ===== Focus ===== */
+  --focus-ring: 0 0 0 3px rgba(242, 140, 40, 0.55);
+
+  /* ===== Typography settings ===== */
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* Font sizes */
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 15px;
+  --text-lg: 17px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 28px;
+  --page-title: 28px;
+  --panel-heading: 17px;
+  --metric-value: 30px;
+
+  /* Line heights */
+  --leading-tight: 1.35;
+  --leading-snug: 1.45;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.7;
+
+  /* ===== Spacing — 4px grid ===== */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* ===== Radius ===== */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+  --radius-pill: 999px;
+
+  /* ===== Shadows (subtle, no glow) ===== */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.5), 0 1px 1px rgba(0, 0, 0, 0.3);
+  --shadow-2: 0 4px 8px rgba(0, 0, 0, 0.45), 0 2px 4px rgba(0, 0, 0, 0.3);
+  --shadow-popup: 0 24px 64px rgba(0, 0, 0, 0.6);
+
+  /* ===== Transitions — restrained ease-out ===== */
+  --transition-fast: 120ms cubic-bezier(0.2, 0, 0, 1);
+  --transition-normal: 180ms cubic-bezier(0.2, 0, 0, 1);
+  --transition-slow: 240ms cubic-bezier(0.2, 0, 0, 1);
+
+  /* ===== Layout ===== */
+  --sidebar-width: 240px;
+  --sidebar-collapsed-width: 64px;
+  --header-height: 60px;
+  --content-max-width: 1500px;
+  --content-padding: 28px;
+
+  /* ===== Z-index ===== */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+  --z-tooltip: 500;
+  --z-overlay: 1000;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    /* Light mode not required for this dark product; keep dark overrides minimal */
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0ms;
+    --transition-normal: 0ms;
+    --transition-slow: 0ms;
+  }
+}

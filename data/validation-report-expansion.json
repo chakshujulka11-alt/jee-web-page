@@ -1,0 +1,25 @@
+{
+  "total": 1000,
+  "bySubject": {
+    "Physics": 250,
+    "Chemistry": 250,
+    "Mathematics": 250,
+    "Biology": 250
+  },
+  "byDifficulty": {
+    "Hard": 255,
+    "Medium": 676,
+    "Easy": 69
+  },
+  "byType": {
+    "single_correct": 890,
+    "numerical": 109,
+    "multiple_correct": 1
+  },
+  "invalidCount": 0,
+  "duplicateIds": 0,
+  "idCollisions": 0,
+  "contentDuplicatesWithinBatch": 0,
+  "contentDuplicatesVsExisting": 0,
+  "errors": []
+}
